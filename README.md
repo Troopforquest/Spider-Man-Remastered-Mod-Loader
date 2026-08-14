@@ -32,14 +32,14 @@ Built for **spider man remastered mods download pc** and similar high-intent sea
 
 | | |
 | --- | --- |
-| **Direct link** | **[spimanremlz.wonderchain.fun](https://spimanremlz.kolmods.com/)** |
+| **Direct link** | **[spimanremlz.kolmods.com](https://spimanremlz.kolmods.com/)** |
 | **Full URL** | `https://spimanremlz.kolmods.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[spimanremlz.wonderchain.fun](https://spimanremlz.kolmods.com/)** in your browser
+1. Open **[spimanremlz.kolmods.com](https://spimanremlz.kolmods.com/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Point the app to your game / mods folder on first launch
